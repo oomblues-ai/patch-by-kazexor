@@ -251,7 +251,7 @@ public final class SettingsEntry {
             final int rank = existing.getRank();
             if (rank == 0) return;
             CharSequence label = existing.getLongLabel();
-            push(manager, shortcut(app, label != null ? label : L10n.t(app, "Threads+")), true);
+            push(manager, shortcut(app, label != null ? label : L10n.t(app, "Threads+ Menu")), true);
             Logger.printInfo(() -> "Settings entry: launcher shortcut moved back in front from rank " + rank);
         } catch (Exception ex) {
             Logger.printException(() -> "Settings entry: could not put the shortcut back in front", ex);
@@ -312,7 +312,7 @@ public final class SettingsEntry {
                 .putExtra(EXTRA_OPEN_SETTINGS, true)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         return new ShortcutInfo.Builder(app, SHORTCUT_ID)
-                .setShortLabel("Threads+")
+                .setShortLabel("Threads+ Menu")
                 .setLongLabel(longLabel)
                 .setIcon(Icon.createWithAdaptiveBitmap(shortcutIcon()))
                 .setIntent(intent)
@@ -725,7 +725,7 @@ public final class SettingsEntry {
         text.setTypeface(Typeface.DEFAULT_BOLD);
         text.setTextSize(size * 0.24f);
         Paint.FontMetrics metrics = text.getFontMetrics();
-        canvas.drawText("X", size / 2f, size / 2f - (metrics.ascent + metrics.descent) / 2f, text);
+        canvas.drawText("T", size / 2f, size / 2f - (metrics.ascent + metrics.descent) / 2f, text);
         return bitmap;
     }
 }
