@@ -97,14 +97,14 @@ public final class HushThreadsPause {
             if (Utils.isMainProcess()) countLastStart(context);
         } catch (RuntimeException failure) {
             // Never let the safety net be what stops Threads from starting.
-            Logger.printException(() -> "HushThreads pause: could not read the last start", failure);
+            Logger.printException(() -> "Threads+ pause: could not read the last start", failure);
         }
         Runnable probe = whileDecidingForTests;
         if (probe != null) probe.run();
         reason = decide(context);
         Setting.setPausedForProcess(reason != Reason.NONE);
         if (reason != Reason.NONE) {
-            Logger.printInfo(() -> "HushThreads is paused for this start: " + reason);
+            Logger.printInfo(() -> "Threads+ is paused for this start: " + reason);
         }
     }
 
@@ -136,7 +136,7 @@ public final class HushThreadsPause {
                 File dir = filesDir != null ? filesDir : context.getFilesDir();
                 write(new File(dir, CRASH_STREAK_NAME), "0");
             } catch (IOException | RuntimeException failure) {
-                Logger.printException(() -> "HushThreads pause: could not turn back on", failure);
+                Logger.printException(() -> "Threads+ pause: could not turn back on", failure);
             }
         }
         return decide(context);
@@ -177,7 +177,7 @@ public final class HushThreadsPause {
             if (streak >= CRASHES_TO_SAFE_MODE) {
                 BaseSettings.SAFE_MODE.save(true);
                 streak = 0;
-                Logger.printInfo(() -> "HushThreads safe mode: three starts in a row crashed within a minute");
+                Logger.printInfo(() -> "Threads+ safe mode: three starts in a row crashed within a minute");
             }
             write(streakFile, Integer.toString(streak));
         }
@@ -218,7 +218,7 @@ public final class HushThreadsPause {
                 if (error.pid == pid) return true;
             }
         } catch (RuntimeException unanswered) {
-            Logger.printException(() -> "HushThreads pause: could not ask for the crash state", unanswered);
+            Logger.printException(() -> "Threads+ pause: could not ask for the crash state", unanswered);
         }
         return false;
     }
@@ -348,7 +348,7 @@ public final class HushThreadsPause {
         try (FileOutputStream out = new FileOutputStream(file)) {
             out.write(text.getBytes(StandardCharsets.US_ASCII));
         } catch (IOException | RuntimeException failure) {
-            Logger.printException(() -> "HushThreads pause: could not write " + file.getName(), failure);
+            Logger.printException(() -> "Threads+ pause: could not write " + file.getName(), failure);
         }
     }
 

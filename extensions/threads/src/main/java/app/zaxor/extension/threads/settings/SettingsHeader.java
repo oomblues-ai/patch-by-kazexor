@@ -96,7 +96,7 @@ final class SettingsHeader {
 
         TextView name = new TextView(context);
         name.setTag(NAME);
-        name.setText("Threads X0R");
+        name.setText("Threads+");
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 21);
         name.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
         name.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);

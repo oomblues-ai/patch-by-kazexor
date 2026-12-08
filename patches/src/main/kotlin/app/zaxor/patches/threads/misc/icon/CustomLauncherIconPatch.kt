@@ -154,7 +154,7 @@ private val launcherIconResourcePatch = resourcePatch {
 @Suppress("unused")
 val customLauncherIconPatch = bytecodePatch(
     name = "Custom launcher icon",
-    description = "Swaps the Threads icon on your home screen for the HushThreads logo, with a one-color version " +
+    description = "Swaps the Threads icon on your home screen for the Threads+ logo, with a one-color version " +
         "for themed icons, so a patched copy is easy to spot. It isn't selected by default. Works as soon as you " +
         "patch it in, with no switch.",
     default = false,

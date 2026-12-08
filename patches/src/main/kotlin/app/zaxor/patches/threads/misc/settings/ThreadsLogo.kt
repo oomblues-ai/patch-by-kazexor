@@ -35,7 +35,7 @@ import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.iface.reference.StringReference
 import com.android.tools.smali.dexlib2.iface.reference.TypeReference
 
-private const val PATCH = "HushThreads settings"
+private const val PATCH = "Threads+ Menu"
 
 internal const val THREADS_LOGO = "$EXTENSION_PACKAGE/settings/ThreadsLogo;"
 internal const val THREADS_LOGO_LONG_PRESS = "$EXTENSION_PACKAGE/settings/ThreadsLogo\$LongPress;"

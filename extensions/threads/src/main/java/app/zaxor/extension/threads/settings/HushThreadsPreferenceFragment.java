@@ -566,7 +566,7 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
             if (build.contains(PatchFamily.APP_LOCK)) {
                 SwitchPreference appLockToggle = toggle(context, Settings.APP_LOCK,
                         L10n.t("App lock (Biometric & PIN)"),
-                        L10n.t("Locks Threads X0R with BiometricPrompt and a local PBKDF2-SHA256 PIN after leaving the app."));
+                        L10n.t("Locks Threads+ with BiometricPrompt and a local PBKDF2-SHA256 PIN after leaving the app."));
                 Preference pinRow = ThreadsX0rRows.appLockPinRow(context);
                 appLockToggle.setOnPreferenceChangeListener((pref, newVal) -> {
                     Activity host = getActivity();
@@ -690,13 +690,13 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
             if (build.contains(PatchFamily.CUSTOM_ACCENT_COLOR)) {
                 appearance.addPreference(toggle(context, Settings.CUSTOM_ACCENT_COLOR,
                         L10n.t("Custom accent color"),
-                        L10n.t("Applies your chosen accent color to the floating tab bar highlight and Threads X0R accents.")));
+                        L10n.t("Applies your chosen accent color to the floating tab bar highlight and Threads+ accents.")));
                 ListPreference accent = ThreadsX0rRows.accentColorRow(context, this::repaintVisibleRows);
                 appearance.addPreference(accent);
                 accent.setDependency(Settings.CUSTOM_ACCENT_COLOR.key);
             }
             if (build.contains(PatchFamily.HEADER_LOGO)) {
-                appearance.addPreference(toggle(context, Settings.HEADER_LOGO, L10n.t("Use the Threads X0R logo"),
+                appearance.addPreference(toggle(context, Settings.HEADER_LOGO, L10n.t("Use Threads+ logo"),
                         L10n.t("Shows the custom header logo at the top of your feed in place of the Threads logo. "
                             + "Restart Threads to see the change.")));
             }
@@ -907,14 +907,14 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
                     L10n.t("Your Instagram is signed by Meta, and it only opens Threads posts and profiles in a Threads "
                         + "signed by Meta. Tapping one in Instagram shows an error saying it couldn't load the website. "
                         + "Posts you open in Threads itself work as usual. Patch Instagram with HushGram, signed with the "
-                        + "same key as HushThreads, and it opens them here.")));
+                        + "same key as Threads+, and it opens them here.")));
         }
 
         // In every build: the release check is the settings entry's own, not a patch's. Its switch
         // is one Pause turns off, so it sits above the Pause row with the rest.
         PreferenceCategory updates = category(screen, L10n.t("Updates"));
-        updates.addPreference(toggle(context, Settings.CHECK_FOR_RELEASES, L10n.t("Check for new HushThreads releases"),
-                L10n.t("Once a day, when Threads starts, checks GitHub for a newer HushThreads and tells you here. "
+        updates.addPreference(toggle(context, Settings.CHECK_FOR_RELEASES, L10n.t("Check for new Threads+ releases"),
+                L10n.t("Once a day, when Threads starts, checks GitHub for a newer Threads+ and tells you here. "
                     + "Nothing is downloaded.")));
         updates.addPreference(checkNowRow(context));
         ReleaseCheck.watch(this);
@@ -940,8 +940,8 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
                         SettingsIcons.BUILD));
             }
             if (build.contains(PatchFamily.CUSTOM_LAUNCHER_ICON)) {
-                patched.addPreference(mark(info(context, L10n.t("HushThreads icon"),
-                        L10n.t("The app's icon on your home screen is the HushThreads logo.")), SettingsIcons.APPEARANCE));
+                patched.addPreference(mark(info(context, L10n.t("Threads+ icon"),
+                        L10n.t("The app's icon on your home screen is the Threads+ logo.")), SettingsIcons.APPEARANCE));
             }
             if (build.contains(PatchFamily.REMOVE_AD_ID)) {
                 patched.addPreference(mark(info(context, L10n.t("Advertising ID removed"),
@@ -964,7 +964,7 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
                         L10n.t("The version number is set as high as Android allows, so Google Play won't offer "
                             + "Meta's updates over this build. Threads still sees its real version. To go back to "
                             + "stock Threads, uninstall this one first, which deletes Threads' data on this phone. "
-                            + "Later HushThreads builds need Change version code too, or they won't install over "
+                            + "Later Threads+ builds need Change version code too, or they won't install over "
                             + "this one.")), SettingsIcons.UPDATES));
             }
             if (build.contains(PatchFamily.REMOVE_SHARE_TARGETS)) {
@@ -988,18 +988,18 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
         hushthreads.addPreference(ThreadsX0rRows.languageRow(context, getActivity()));
         hushthreads.addPreference(ThreadsX0rRows.localStatsRow(context));
         hushthreads.addPreference(ThreadsX0rRows.clearCacheRow(context));
-        hushthreads.addPreference(mark(toggle(context, BaseSettings.PAUSED, L10n.t("Pause Threads X0R"),
-                L10n.t("Turns off every Threads X0R switch except Debug logging the next time Threads starts. What "
+        hushthreads.addPreference(mark(toggle(context, BaseSettings.PAUSED, L10n.t("Pause Threads+"),
+                L10n.t("Turns off every Threads+ switch except Debug logging the next time Threads starts. What "
                     + "you chose when you patched stays, and your choices are saved.")), SettingsIcons.PAUSE));
         // A switch for each way into these settings this build has (HushFacebook#146). They're the
         // settings entry's own, so a pause leaves them as they are.
         ways = new WaysIn();
         ways.add(hushthreads, context, BaseSettings.SETTINGS_SHORTCUT, L10n.t("Settings shortcut on the app icon"),
-                L10n.t("Puts HushThreads settings in the menu you get by holding Threads' icon. Off, it leaves that "
+                L10n.t("Puts Threads+ Menu in the menu settings you get by holding Threads' icon. Off, it leaves that "
                         + "menu."), SettingsIcons.OPENING);
         if (ThreadsSettingsRow.shows()) {
             ways.add(hushthreads, context, BaseSettings.SETTINGS_ROW, L10n.t("Settings row in Threads' settings"),
-                    L10n.t("Adds a HushThreads row just above More settings in Threads' settings. Off, the row is gone "
+                    L10n.t("Adds a Threads+ row just above More settings in Threads' settings. Off, the row is gone "
                             + "the next time you open Threads' settings."), SettingsIcons.SETTINGS);
         }
         if (ThreadsLogo.inBuild()) {
@@ -1043,7 +1043,7 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
         if (stays != null) hushthreads.addPreference(info(context, L10n.t(STAYS_WHILE_PAUSED), stays));
 
         PreferenceCategory about = category(screen, L10n.t("About"));
-        about.addPreference(mark(info(context, L10n.t("Version"), L10n.f("Threads X0R %1$s on Threads %2$s",
+        about.addPreference(mark(info(context, L10n.t("Version"), L10n.f("Threads+ %1$s on Threads %2$s",
                 L10n.isolate(Utils.getPatchesReleaseVersion()), L10n.isolate(Utils.getAppVersionName()))
                 + "\n" + L10n.f("Build %1$s", L10n.isolate(Utils.getPatchesBuildIdentity()))), SettingsIcons.ABOUT));
 
@@ -1263,12 +1263,12 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
                 paused ? palette.summary : palette.heading));
         statusCard = card;
         if (!paused) {
-            card.setTitle(L10n.t("Threads X0R is on"));
+            card.setTitle(L10n.t("Threads+ is on"));
             card.setSelectable(false);
             showStatus(card, context);
             return card;
         }
-        card.setTitle(L10n.t("Threads X0R is paused"));
+        card.setTitle(L10n.t("Threads+ is paused"));
         showStatus(card, context);
         // A tap acts at once, taking the pause off the next start, and the card says so in words.
         card.actsAtOnce = true;
@@ -1322,7 +1322,7 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
             // The switches stay as they were until the file goes, so say when they still pause.
             String left = BaseSettings.PAUSED.savedValue() || BaseSettings.SAFE_MODE.savedValue()
                     ? L10n.f("The file %1$s couldn't be removed. Delete it from %2$s, then tap Resume again.", file, folder)
-                    : L10n.f("The file %1$s couldn't be removed. Delete it from %2$s to turn HushThreads back on.",
+                    : L10n.f("The file %1$s couldn't be removed. Delete it from %2$s to turn Threads+ back on.",
                     file, folder);
             statusCard.setSummary(left);
             // Resume can be tapped on a category page too, where the card isn't in view.
@@ -1330,7 +1330,7 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
             return;
         }
         if (still != HushThreadsPause.Reason.NONE) {
-            Utils.showToastLong(L10n.t("Couldn't turn HushThreads back on. Try again."));
+            Utils.showToastLong(L10n.t("Couldn't turn Threads+ back on. Try again."));
         }
         showStatus(statusCard, context);
     }
@@ -1348,12 +1348,12 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
         if (!HushThreadsPause.isPaused()) {
             // The header names the versions and the build line sits under the list, so a card
             // that shows for nothing but a newer release holds only that release's line.
-            status = pausedNext ? L10n.t("HushThreads pauses when Threads restarts.") : null;
+            status = pausedNext ? L10n.t("Threads+ pauses when Threads restarts.") : null;
         } else if (pausedNext) {
             status = pausedSummary(HushThreadsPause.reason(), context.getPackageName())
                     + " " + L10n.t("Tap to turn it back on.");
         } else {
-            status = L10n.t("HushThreads turns back on when Threads restarts.");
+            status = L10n.t("Threads+ turns back on when Threads restarts.");
         }
         // The build is the line under everything else on the main list, so the card leaves it out.
         String release = ReleaseCheck.statusLine();
@@ -1475,14 +1475,14 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
             case CRASH_LOOP:
                 // Only a crash, a native crash or a hang counts toward safe mode (HushThreadsPause).
                 why = L10n.t("Threads crashed or froze within a minute of starting three times in a row, so "
-                        + "HushThreads paused itself.");
+                        + "Threads+ paused itself.");
                 break;
             case MARKER_FILE:
-                why = L10n.f("A file named %1$s in %2$s paused HushThreads.",
+                why = L10n.f("A file named %1$s in %2$s paused Threads+.",
                         L10n.isolate(HushThreadsPause.MARKER_FILE_NAME), L10n.isolate(markerFolder(packageName)));
                 break;
             default:
-                why = L10n.t("You paused HushThreads.");
+                why = L10n.t("You paused Threads+.");
                 break;
         }
         return why + " " + L10n.t("Every switch but Debug logging acts as if it were off, and what was set when you "
@@ -1973,6 +1973,6 @@ public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragm
 
     @Override
     protected CharSequence initializationErrorTitle(@Nullable Context context) {
-        return L10n.t(context, "HushThreads settings couldn't open");
+        return L10n.t(context, "Threads+ Menu couldn't open");
     }
 }

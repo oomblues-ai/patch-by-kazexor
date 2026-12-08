@@ -88,7 +88,7 @@ public final class SettingsDialog extends DialogFragment {
     private TextView pageTitle;
     private LinearLayout rootFrame;
     /** What the bar calls the page once the header's name has scrolled away. */
-    private CharSequence pageName = "Threads X0R";
+    private CharSequence pageName = "Threads+";
     private HeaderColumn column;
     /** The header over the search: the logo, with the name and the version line beside it. */
     private View header;
@@ -295,7 +295,7 @@ public final class SettingsDialog extends DialogFragment {
         TextView title = new TextView(getContext());
         pageTitle = title;
         title.setTag(PAGE_TITLE);
-        title.setText("Threads X0R");
+        title.setText("Threads+");
         title.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);
         // The bar, every page opened from it and search all show their name here, in the logo's blues.
         ShimmerTitle.wear(title, ap.bgTop);

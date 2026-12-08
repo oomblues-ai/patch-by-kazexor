@@ -34,7 +34,7 @@ internal class SettingsPicture(val png: String, val name: String)
  */
 internal val SETTINGS_PICTURES = listOf(SettingsPicture("settings_logo.png", SETTINGS_LOGO))
 
-private fun refuseLogo(why: String): Nothing = throw PatchException("HushThreads settings: $why")
+private fun refuseLogo(why: String): Nothing = throw PatchException("Threads+ Menu: $why")
 
 /**
  * The pictures the patch carries, by their path in the decoded res folder. They go in drawable-nodpi,

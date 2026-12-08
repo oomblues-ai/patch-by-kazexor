@@ -22,7 +22,7 @@ import app.zaxor.extension.threads.shared.Utils;
  */
 @SuppressWarnings("unused")
 public final class ThreadsSettingsRow {
-    static final String TITLE = "Threads X0R";
+    static final String TITLE = "Threads+";
 
     /**
      * Threads' own icons for the row, first choice first. Drawable names survive Threads' build,

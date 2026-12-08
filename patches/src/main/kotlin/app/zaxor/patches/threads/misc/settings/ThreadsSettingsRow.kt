@@ -37,7 +37,7 @@ import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.iface.reference.StringReference
 import com.android.tools.smali.dexlib2.iface.reference.TypeReference
 
-private const val PATCH = "HushThreads settings"
+private const val PATCH = "Threads+ Menu"
 
 internal const val SETTINGS_ROW = "$EXTENSION_PACKAGE/settings/ThreadsSettingsRow;"
 internal const val SETTINGS_ROW_CLICK = "$EXTENSION_PACKAGE/settings/ThreadsSettingsRow\$Click;"

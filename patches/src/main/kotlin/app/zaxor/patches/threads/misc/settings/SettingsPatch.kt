@@ -163,7 +163,7 @@ internal const val SETTINGS_FILE_PICKER_CONFIG_CHANGES =
 @Suppress("unused")
 val settingsPatch = bytecodePatch(
     name = "Settings menu",
-    description = "Adds a HushThreads page to Threads where you turn features on or off, pause HushThreads, back up" +
+    description = "Adds a Threads+ page to Threads where you turn features on or off, pause Threads+, back up" +
         " your settings and read the licenses. Open it from Threads' own settings, or long-press the Threads " +
         "logo at the top of your feed. Works as soon as you patch it in. Each way in has its own switch under " +
         "Pause, backup and diagnostics, and the last one that's on stays on.",
@@ -214,7 +214,7 @@ val settingsPatch = bytecodePatch(
         try {
             addThreadsSettingsRow()
         } catch (e: PatchException) {
-            patchLog.warning("${e.message} The HushThreads row is left out of Threads' settings; HushThreads still opens from its launcher shortcut and App info.")
+            patchLog.warning("${e.message} The Threads+ row is left out of Threads' settings; Threads+ still opens from its launcher shortcut and App info.")
         }
 
         // The same for the long press on the Threads logo, which also reads everything before it
@@ -222,7 +222,7 @@ val settingsPatch = bytecodePatch(
         try {
             addLogoLongPress()
         } catch (e: PatchException) {
-            patchLog.warning("${e.message} The long press on the Threads logo is left out. HushThreads still opens from the row in Threads' settings, its launcher shortcut and App info.")
+            patchLog.warning("${e.message} The long press on the Threads logo is left out. Threads+ still opens from the row in Threads' settings, its launcher shortcut and App info.")
         }
     }
 }

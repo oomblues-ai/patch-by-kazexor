@@ -23,7 +23,7 @@ public final class FamilyNames {
     public static final String SCREENSHOT_DETECTION = "Disable screenshot detection";
     public static final String SPOOF_SIM_REGION = "Spoof SIM region";
     public static final String PURE_BLACK = "Pure black dark mode";
-    public static final String HEADER_LOGO = "Threads X0R header logo";
+    public static final String HEADER_LOGO = "Threads+ header logo";
     public static final String CUSTOM_FONT = "Custom font";
     public static final String HIDE_INSTAGRAM_BUTTON = "Hide the Instagram button";
     public static final String HIDE_CREATE_GROUP_BUTTON = "Hide the Create group button";

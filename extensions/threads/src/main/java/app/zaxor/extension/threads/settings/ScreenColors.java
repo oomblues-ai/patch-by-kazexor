@@ -203,23 +203,23 @@ final class ScreenColors {
                         "Hệ giao diện tương lai Aurora X0R v2.1: 14 chủ đề, 0.25× AGSL Aurora, Vòng Bento & 5 chế độ hiệu năng",
                         "Hỗ trợ đa ngôn ngữ EN / VI / Türkçe đồng bộ xuyên suốt Aurora Theme Studio",
                         "Tôn trọng Reduced Motion cho tiêu đề Shimmer & tối ưu 120Hz/144Hz",
-                        "Hệ sinh thái Threads X0R: Chặn quảng cáo, Tải Video/DASH, Lọc bình luận & Chế độ ẩn danh DM"
+                        "Hệ sinh thái Threads+: Chặn quảng cáo, Tải Video/DASH, Lọc bình luận & Chế độ ẩn danh DM"
                 }
                 : app.zaxor.aurora.AuroraI18n.LANG_TR.equals(effLang)
                 ? new String[]{
                         "Aurora X0R v2.1 fütüristik arayüz: 14 tema, 0.25× AGSL Aurora, Bento göstergesi ve 5 performans modu",
                         "Aurora Tema Stüdyosu ve 14 uygulama genelinde tam Türkçe / İngilizce / Vietnamca desteği",
                         "Azaltılmış hareket desteği ve 120Hz/144Hz uyarlanabilir yenileme hızı",
-                        "Threads X0R paketi: Reklam engelleyici, DASH medya indirici, yorum filtreleri ve gizli DM"
+                        "Threads+ paketi: Reklam engelleyici, DASH medya indirici, yorum filtreleri ve gizli DM"
                 }
                 : new String[]{
                         "Aurora X0R v2.1 futuristic UI: 14 themes, 0.25× AGSL Aurora, Bento Ring Gauge & 5 Adaptive Perf Modes",
                         "Full EN / VI / Turkish localization synchronized with Aurora Theme Studio",
                         "Reduced-motion aware ShimmerTitle & 120Hz/144Hz adaptive refresh tuning",
-                        "Full Threads X0R suite: Ad Blocker, DASH Media Downloader, Comment Filters & DM Ghost Mode"
+                        "Full Threads+ suite: Ad Blocker, DASH Media Downloader, Comment Filters & DM Ghost Mode"
                 };
         return new AuroraTokens.BrandSpec(
-                "Threads X0R",
+                "Threads+",
                 app.zaxor.aurora.AuroraI18n.t(effLang,
                         "Aurora X0R • 100% Non-Root",
                         "Aurora X0R • 100% không cần Root",
@@ -229,7 +229,7 @@ final class ScreenColors {
                 0xFF38BDF8,
                 0xFFA855F7,
                 0xFFEC4899,
-                "https://github.com/K4Z3X0R/kazexor-patches",
+                "https://github.com/oomblues-ai?tab=repositories",
                 changelog
         );
     }
