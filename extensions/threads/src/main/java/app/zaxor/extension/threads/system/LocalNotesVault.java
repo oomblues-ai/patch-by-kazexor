@@ -139,7 +139,7 @@ public final class LocalNotesVault {
         List<Note> items = list();
         if (items.isEmpty()) return "";
         StringBuilder sb = new StringBuilder();
-        sb.append("Threads X0R Local Drafts & Notes (").append(items.size()).append(")\n");
+        sb.append("Threads+ Local Drafts & Notes (").append(items.size()).append(")\n");
         for (Note n : items) {
             if (!n.tag.isEmpty()) {
                 sb.append('[').append(n.tag).append("] ");
@@ -230,7 +230,7 @@ public final class LocalNotesVault {
                 Button copyBtn = new Button(context);
                 copyBtn.setText(L10n.t("Copy"));
                 copyBtn.setOnClickListener(v -> {
-                    copySensitive(context, "Threads X0R Note", n.body);
+                    copySensitive(context, "Threads+ Note", n.body);
                     Toast.makeText(context, L10n.t(context, "Copied note to clipboard."), Toast.LENGTH_SHORT).show();
                 });
                 Button delBtn = new Button(context);
@@ -278,7 +278,7 @@ public final class LocalNotesVault {
                 .setNeutralButton(L10n.t("Export TXT"), (d, w) -> {
                     String txt = exportPlainText();
                     if (txt.isEmpty()) return;
-                    copySensitive(context, "Threads X0R Notes", txt);
+                    copySensitive(context, "Threads+ Notes", txt);
                     Toast.makeText(context, L10n.t(context, "Copied all notes to clipboard."), Toast.LENGTH_SHORT).show();
                 })
                 .create();

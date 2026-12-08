@@ -102,7 +102,7 @@ public final class AccentColors {
     }
 
     public static String labelFor(String key) {
-        if (key == null) return "Threads X0R Blue";
+        if (key == null) return "Threads+ Blue";
         switch (key) {
             case ELECTRIC_VIOLET: return "Electric Violet";
             case EMERALD: return "Emerald Green";
@@ -113,7 +113,7 @@ public final class AccentColors {
             case MONOCHROME: return "Monochrome Graphite";
             case DYNAMIC_MATERIAL_YOU: return "Dynamic (Material You)";
             case DEFAULT_BLUE:
-            default: return "Threads X0R Blue";
+            default: return "Threads+ Blue";
         }
     }
 }

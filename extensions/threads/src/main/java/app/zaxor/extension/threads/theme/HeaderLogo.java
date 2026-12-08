@@ -38,7 +38,7 @@ import app.zaxor.extension.threads.shared.settings.Setting;
  */
 public final class HeaderLogo {
     /** Count label for a logo drawn. */
-    static final String DRAWN = "drew the HushThreads logo";
+    static final String DRAWN = "drew the Threads+ logo";
     /** Prefix for a refusal's count label; one label per fixed reason from offBecause(). */
     static final String LEFT_TO_THREADS = "left the logo to Threads: ";
     /** The drawable the settings patch writes into res/drawable-nodpi, as the settings header names it. */
@@ -112,7 +112,7 @@ public final class HeaderLogo {
     @Nullable
     private static String offBecause() {
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!Settings.HEADER_LOGO.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!Settings.HEADER_LOGO.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 

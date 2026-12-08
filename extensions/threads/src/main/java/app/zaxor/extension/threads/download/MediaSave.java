@@ -1105,7 +1105,7 @@ public final class MediaSave {
             Feedback.show(application, L10n.t(application, "Saving..."), false);
         } else {
             Feedback.show(application,
-                L10n.t(application, "Saving... To cancel, open Downloads in HushThreads settings."), true);
+                L10n.t(application, "Saving... To cancel, open Downloads in Threads+ Menu."), true);
         }
 
         Thread worker = new Thread(() -> {

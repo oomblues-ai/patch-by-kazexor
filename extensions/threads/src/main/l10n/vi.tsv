@@ -273,14 +273,14 @@ Export diagnostic report	Xuất báo cáo chẩn đoán
 Clear diagnostic data	Xóa dữ liệu chẩn đoán
 Invasive permissions removed	Đã gỡ các quyền nhạy cảm
 Contacts, phone state, location, and OS screenshot/recording detection permissions were stripped at patch time.	Các quyền danh bạ, trạng thái điện thoại, vị trí và phát hiện chụp/quay màn hình đã bị gỡ khi vá APK.
-%1$d item in that file isn't a setting this version of HushThreads knows, so it'll be left out.	%1$d mục trong tệp đó không phải cài đặt mà phiên bản Threads X0R này nhận biết, nên sẽ được bỏ qua.
-%1$d items in that file aren't settings this version of HushThreads knows, so they'll be left out.	%1$d mục trong tệp đó không phải cài đặt mà phiên bản Threads X0R này nhận biết, nên sẽ được bỏ qua.
+%1$d item in that file isn't a setting this version of Threads+ knows, so it'll be left out.	%1$d mục trong tệp đó không phải cài đặt mà phiên bản Threads X0R này nhận biết, nên sẽ được bỏ qua.
+%1$d items in that file aren't settings this version of Threads+ knows, so they'll be left out.	%1$d mục trong tệp đó không phải cài đặt mà phiên bản Threads X0R này nhận biết, nên sẽ được bỏ qua.
 %1$d switch will change.	%1$d công tắc sẽ thay đổi.
 %1$d switches will change.	%1$d công tắc sẽ thay đổi.
 %1$s. It was set when you patched, so Pause can't turn it off. To rule it out, patch again and leave out that patch.	%1$s. Mục này được cài khi vá nên Tạm dừng không thể tắt. Để loại trừ, hãy vá lại và bỏ chọn bản vá đó.
 %1$s. They were set when you patched, so Pause can't turn them off. To rule one out, patch again and leave out the patch in brackets after it.	%1$s. Các mục này được cài khi vá nên Tạm dừng không thể tắt. Để loại trừ, hãy vá lại và bỏ chọn bản vá trong ngoặc.
 A diagnostic report is already being saved.	Báo cáo chẩn đoán đang được lưu.
-A file named %1$s in %2$s paused HushThreads.	Tệp %1$s trong %2$s đã tạm dừng Threads X0R.
+A file named %1$s in %2$s paused Threads+.	Tệp %1$s trong %2$s đã tạm dừng Threads X0R.
 Advertising ID removed	Đã gỡ bỏ ID quảng cáo
 Android 11 and older don't say which links open here. Tap to open this app's settings, then Open by default.	Android 11 trở xuống không hiển thị liên kết mở tại đây. Nhấn để mở cài đặt ứng dụng, rồi chọn Mở theo mặc định.
 Android only sends Threads links to an app signed by Meta. Selecting the addresses sends their links here instead. Your other link settings stay as they are.	Android chỉ gửi liên kết Threads cho ứng dụng do Meta ký. Chọn các địa chỉ web để mở liên kết tại đây. Các cài đặt liên kết khác được giữ nguyên.
@@ -298,62 +298,62 @@ Couldn't put back the diagnostic data. Try again.	Không thể khôi phục dữ
 Couldn't save the settings file. Try again.	Không thể lưu tệp cài đặt. Vui lòng thử lại.
 Couldn't start that. Try again in a moment.	Không thể bắt đầu thao tác này. Thử lại sau giây lát.
 Couldn't start the report export. Try again shortly.	Không thể xuất báo cáo. Thử lại sau giây lát.
-Couldn't turn HushThreads back on. Try again.	Không thể bật lại Threads X0R. Vui lòng thử lại.
+Couldn't turn Threads+ back on. Try again.	Không thể bật lại Threads X0R. Vui lòng thử lại.
 Diagnostic data cleared. Tap again to put it back.	Đã xóa dữ liệu chẩn đoán. Nhấn lại để khôi phục.
 Diagnostic data put back.	Đã khôi phục dữ liệu chẩn đoán.
 Diagnostic report copied to the clipboard.	Đã sao chép báo cáo chẩn đoán vào bộ nhớ tạm.
 Clears the saved log, patch check results and any kept crash that a report would include.	Xóa nhật ký đã lưu, kết quả kiểm tra bản vá và lỗi sập được giữ lại trong báo cáo.
 Every switch but Debug logging acts as if it were off, and what was set when you patched stays in. Your settings stay as they are.	Mọi công tắc (trừ Nhật ký gỡ lỗi) tạm thời hoạt động như đã tắt; các bản vá áp dụng lúc vá vẫn giữ nguyên. Tùy chọn của bạn không bị mất.
-Turns off every HushThreads switch except Debug logging the next time Threads starts. What you chose when you patched stays, and your choices are saved.	Tắt mọi công tắc Threads X0R (trừ Nhật ký gỡ lỗi) ở lần khởi động tiếp theo. Các bản vá lúc đóng gói vẫn giữ nguyên và tùy chọn của bạn được bảo toàn.
-HushThreads %1$s on Threads %2$s	Threads X0R %1$s trên Threads %2$s
-HushThreads %1$s targets Threads %2$s.	Threads X0R %1$s hỗ trợ Threads %2$s.
-HushThreads pauses when Threads restarts.	Threads X0R sẽ tạm dừng khi khởi động lại Threads.
-HushThreads turns back on when Threads restarts.	Threads X0R sẽ bật lại khi khởi động lại Threads.
+Turns off every Threads+ switch except Debug logging the next time Threads starts. What you chose when you patched stays, and your choices are saved.	Tắt mọi công tắc Threads X0R (trừ Nhật ký gỡ lỗi) ở lần khởi động tiếp theo. Các bản vá lúc đóng gói vẫn giữ nguyên và tùy chọn của bạn được bảo toàn.
+Threads+ %1$s on Threads %2$s	Threads X0R %1$s trên Threads %2$s
+Threads+ %1$s targets Threads %2$s.	Threads X0R %1$s hỗ trợ Threads %2$s.
+Threads+ pauses when Threads restarts.	Threads X0R sẽ tạm dừng khi khởi động lại Threads.
+Threads+ turns back on when Threads restarts.	Threads X0R sẽ bật lại khi khởi động lại Threads.
 It targets Threads %1$s.	Nhắm mục tiêu Threads %1$s.
 None of Threads' web addresses are selected for this app, so their links open elsewhere. Tap to select them in Android's settings.	Chưa chọn địa chỉ web Threads nào cho ứng dụng này, nên liên kết sẽ mở ở nơi khác. Nhấn để chọn trong cài đặt Android.
 Only some of Threads' web addresses are selected for this app, and links to the rest open elsewhere. Tap to select them in Android's settings.	Chỉ một số địa chỉ web Threads được chọn cho ứng dụng này. Nhấn để chọn đầy đủ trong cài đặt Android.
 Save your switches to a file. Pause and Debug logging aren't included, and neither is the release check.	Lưu các công tắc ra tệp. Không bao gồm Tạm dừng, Nhật ký gỡ lỗi, mã PIN và thông tin proxy.
 Saved. Restart Threads to apply this change.	Đã lưu. Khởi động lại Threads để áp dụng thay đổi.
 Some Threads screens check who signed the app and fail on a patched one. This fix makes them open again.	Một số màn hình Threads kiểm tra chữ ký ứng dụng và lỗi trên bản đã vá. Bản sửa này giúp mở lại bình thường.
-Settings exported. The app holding the file wouldn't let HushThreads read it back, so it wasn't checked.	Đã xuất cài đặt. Ứng dụng quản lý tệp không cho đọc lại nên chưa kiểm tra xác nhận.
+Settings exported. The app holding the file wouldn't let Threads+ read it back, so it wasn't checked.	Đã xuất cài đặt. Ứng dụng quản lý tệp không cho đọc lại nên chưa kiểm tra xác nhận.
 Sponsored posts in For you and Following	Bài viết được tài trợ trong Dành cho bạn và Đang theo dõi
 Suggested accounts in your feed	Tài khoản gợi ý trên bảng tin của bạn
 Ads and suggested accounts in your feed	Quảng cáo, xu hướng, bộ lọc bài viết và tài khoản gợi ý
-The app holding that file is taking too long, so HushThreads stopped waiting. Nothing was changed.	Ứng dụng quản lý tệp phản hồi quá lâu nên đã dừng chờ. Chưa có gì thay đổi.
+The app holding that file is taking too long, so Threads+ stopped waiting. Nothing was changed.	Ứng dụng quản lý tệp phản hồi quá lâu nên đã dừng chờ. Chưa có gì thay đổi.
 The app holding the last settings file still hasn't answered. Try again later.	Ứng dụng quản lý tệp cài đặt trước đó vẫn chưa phản hồi. Thử lại sau.
-The app holding the settings file is taking too long, so HushThreads stopped waiting. That app may still finish saving it, so check the file before you rely on it.	Ứng dụng lưu tệp phản hồi quá lâu nên đã dừng chờ. Hãy kiểm tra lại tệp trước khi dùng.
+The app holding the settings file is taking too long, so Threads+ stopped waiting. That app may still finish saving it, so check the file before you rely on it.	Ứng dụng lưu tệp phản hồi quá lâu nên đã dừng chờ. Hãy kiểm tra lại tệp trước khi dùng.
 The file %1$s couldn't be removed. Delete it from %2$s, then tap Resume again.	Không thể xóa tệp %1$s. Hãy xóa tệp đó trong %2$s rồi nhấn Tiếp tục.
 The settings file was saved, but it doesn't read back as what was written. Save it again as a new file.	Tệp cài đặt đã được lưu nhưng nội dung đọc lại không khớp. Vui lòng lưu lại thành tệp mới.
 This build didn't record which report types it covers. Patch again to see them.	Bản build này chưa ghi nhận danh sách loại báo cáo phân tích. Hãy vá lại để xem.
 Threads can't read your phone's advertising ID. The permission for it is gone from this build.	Threads không thể đọc ID quảng cáo của máy. Quyền này đã bị gỡ khỏi bản build.
-Threads crashed or froze within a minute of starting three times in a row, so HushThreads paused itself.	Threads bị sập hoặc treo trong phút đầu tiên 3 lần liên tiếp nên Threads X0R đã tự động tạm dừng (Safe Mode).
+Threads crashed or froze within a minute of starting three times in a row, so Threads+ paused itself.	Threads bị sập hoặc treo trong phút đầu tiên 3 lần liên tiếp nên Threads X0R đã tự động tạm dừng (Safe Mode).
 Threads' web addresses are selected for this app in Android's settings, so their links open here.	Địa chỉ web của Threads đã được chọn cho ứng dụng này trong cài đặt Android nên liên kết mở tại đây.
 Tracking in links and analytics uploads	Chế độ ẩn danh DM, lọc link theo dõi và chặn phân tích
 Try again, or go back to Threads.	Thử lại hoặc quay về Threads.
 Until you resume, every switch but Debug logging acts as if it were off. Changes made when you patched stay in.	Cho đến khi tiếp tục, mọi công tắc (trừ Nhật ký gỡ lỗi) tạm thời tắt. Các thay đổi lúc đóng gói APK vẫn giữ nguyên.
 Full report saved to %1$s	Đã lưu báo cáo đầy đủ vào %1$s
-HushThreads is on	Threads X0R đang bật
-HushThreads is paused	Threads X0R đang tạm dừng
-HushThreads settings	Cài đặt Threads X0R
-HushThreads settings couldn't open	Không mở được cài đặt Threads X0R
+Threads+ is on	Threads X0R đang bật
+Threads+ is paused	Threads X0R đang tạm dừng
+Threads+ Menu	Cài đặt Threads X0R
+Threads+ Menu couldn't open	Không mở được cài đặt Threads X0R
 Import	Nhập
 Importing settings	Đang nhập cài đặt
 OK	OK
-Pause HushThreads	Tạm dừng Threads X0R
+Pause Threads+	Tạm dừng Threads X0R
 Re-signed build fix	Sửa màn hình trên bản đã ký lại
 Reading the settings file	Đang đọc tệp cài đặt
 Save full report	Lưu báo cáo đầy đủ
-Check for new HushThreads releases	Kiểm tra phiên bản mới
-Once a day, when Threads starts, checks GitHub for a newer HushThreads and tells you here. Nothing is downloaded.	Mỗi ngày một lần khi mở Threads, kiểm tra GitHub xem có bản mới không. Không tự tải xuống.
+Check for new Threads+ releases	Kiểm tra phiên bản mới
+Once a day, when Threads starts, checks GitHub for a newer Threads+ and tells you here. Nothing is downloaded.	Mỗi ngày một lần khi mở Threads, kiểm tra GitHub xem có bản mới không. Không tự tải xuống.
 Check now	Kiểm tra ngay
 Asks GitHub for the newest release right now, even with the switch above off.	Kiểm tra bản phát hành mới nhất trên GitHub ngay lập tức.
 Checking GitHub now.	Đang kiểm tra GitHub.
-HushThreads %1$s is out. Update it in Morphe Manager.	Đã có phiên bản %1$s mới. Hãy cập nhật trong Morphe Manager.
-You have the newest HushThreads release.	Bạn đang dùng phiên bản mới nhất.
-The newest HushThreads release is %1$s.	Phiên bản mới nhất hiện tại là %1$s.
+Threads+ %1$s is out. Update it in Morphe Manager.	Đã có phiên bản %1$s mới. Hãy cập nhật trong Morphe Manager.
+You have the newest Threads+ release.	Bạn đang dùng phiên bản mới nhất.
+The newest Threads+ release is %1$s.	Phiên bản mới nhất hiện tại là %1$s.
 Couldn't reach GitHub. Try again later.	Không thể kết nối GitHub. Thử lại sau.
 GitHub is turning away checks from this network for now. Try again later.	GitHub tạm thời giới hạn kiểm tra từ mạng này. Thử lại sau.
-GitHub sent back something HushThreads couldn't read. Try again later.	GitHub trả về dữ liệu không hợp lệ. Thử lại sau.
+GitHub sent back something Threads+ couldn't read. Try again later.	GitHub trả về dữ liệu không hợp lệ. Thử lại sau.
 Saving the settings file	Đang lưu tệp cài đặt
 Settings couldn't open	Không mở được cài đặt
 Settings couldn't refresh completely. Reopen settings and try again.	Không thể làm mới đầy đủ cài đặt. Hãy mở lại và thử lại.
@@ -365,13 +365,13 @@ Tap to turn it back on.	Nhấn để bật lại.
 That file is too large to be a settings file. Nothing was changed.	Tệp quá lớn so với tệp cài đặt. Chưa có gì thay đổi.
 That file isn't readable text, so it may have been damaged on the way. Nothing was changed.	Tệp không phải văn bản hợp lệ hoặc đã bị hỏng. Chưa có gì thay đổi.
 That file lists a setting twice, so there's no telling which value to use. Nothing was changed.	Tệp chứa cài đặt trùng lặp. Chưa có gì thay đổi.
-That isn't a HushThreads settings file. Nothing was changed.	Đó không phải tệp cài đặt hợp lệ của Threads X0R. Chưa có gì thay đổi.
-That settings file holds a value HushThreads can't read. Nothing was changed.	Tệp cài đặt chứa giá trị không đọc được. Chưa có gì thay đổi.
+That isn't a Threads+ Menu file. Nothing was changed.	Đó không phải tệp cài đặt hợp lệ của Threads X0R. Chưa có gì thay đổi.
+That settings file holds a value Threads+ can't read. Nothing was changed.	Tệp cài đặt chứa giá trị không đọc được. Chưa có gì thay đổi.
 That settings file is damaged or only partly downloaded. Nothing was changed.	Tệp cài đặt bị lỗi hoặc chưa tải xong. Chưa có gì thay đổi.
-That settings file was written by a newer HushThreads than this one. Nothing was changed.	Tệp cài đặt được tạo bởi phiên bản mới hơn. Chưa có gì thay đổi.
+That settings file was written by a newer Threads+ than this one. Nothing was changed.	Tệp cài đặt được tạo bởi phiên bản mới hơn. Chưa có gì thay đổi.
 The diagnostic report couldn't be saved yet. Try again in a moment.	Chưa thể lưu báo cáo chẩn đoán lúc này. Thử lại sau giây lát.
 The diagnostic report couldn't be saved. Try again.	Không thể lưu báo cáo chẩn đoán. Thử lại.
-The file %1$s couldn't be removed. Delete it from %2$s to turn HushThreads back on.	Không thể xóa tệp %1$s. Hãy xóa khỏi %2$s để bật lại Threads X0R.
+The file %1$s couldn't be removed. Delete it from %2$s to turn Threads+ back on.	Không thể xóa tệp %1$s. Hãy xóa khỏi %2$s để bật lại Threads X0R.
 Your choices are saved. Tap Resume, then restart Threads.	Tùy chọn của bạn đã được lưu. Nhấn Tiếp tục rồi khởi động lại Threads.
 the re-signed build fix	bản sửa màn hình ký lại
 The setting couldn't finish updating. Its saved value is shown.	Không thể hoàn tất cập nhật cài đặt. Đang hiển thị giá trị đã lưu.
@@ -380,7 +380,7 @@ There's no diagnostic data to put back.	Không có dữ liệu chẩn đoán đ�
 They're chosen in Morphe Manager when you patch, and Pause doesn't turn them off. Patch again to change them.	Các mục này được chọn trong Morphe Manager lúc vá và Tạm dừng không tắt được. Vá lại nếu muốn thay đổi.
 This phone has no file picker, so there's no way to choose a file here.	Thiết bị không có trình chọn tệp để chọn tập tin.
 Record patch activity and show errors for a bug report. Leave off during normal use.	Ghi lại hoạt động bản vá và lỗi để báo cáo sự cố. Nên tắt khi dùng bình thường.
-You paused HushThreads.	Bạn đã tạm dừng Threads X0R.
+You paused Threads+.	Bạn đã tạm dừng Threads X0R.
 Your switches already match that file, so nothing will change.	Các công tắc hiện tại đã khớp tệp đó nên không có gì thay đổi.
 Copy a short report to the clipboard.	Sao chép báo cáo rút gọn vào bộ nhớ tạm.
 Save the full report in Download/Morphe.	Lưu báo cáo đầy đủ vào Download/Morphe.
@@ -436,7 +436,7 @@ File name set to %1$s.	Đã đặt tên tệp thành %1$s.
 Folder name	Tên thư mục
 Folder set to %1$s.	Đã đặt thư mục thành %1$s.
 How far a photo or video you're saving has got, with a button to cancel it	Tiến độ lưu ảnh/video kèm nút hủy
-HushThreads saves	Lượt tải Threads X0R
+Threads+ saves	Lượt tải Threads X0R
 Joining the picture and sound	Đang ghép hình và âm thanh
 Last carousel save	Lượt lưu bộ ảnh gần nhất
 Link expired. Reopen the post and try again	Liên kết đã hết hạn. Mở lại bài viết và thử lại
@@ -460,13 +460,13 @@ Saving a carousel	Đang lưu bộ ảnh/video
 Saving a photo	Đang lưu ảnh
 Saving a video	Đang lưu video
 Saving...	Đang lưu...
-Saving... To cancel, open Downloads in HushThreads settings.	Đang lưu... Để hủy, mở mục Tải xuống trong cài đặt Threads X0R.
+Saving... To cancel, open Downloads in Threads+ Menu.	Đang lưu... Để hủy, mở mục Tải xuống trong cài đặt Threads X0R.
 Smallest	Nhỏ nhất
 Video file name	Tên tệp video
 Videos are named %1$s. Photos are always named %2$s followed by the date and time.	Video đặt tên theo %1$s. Ảnh luôn bắt đầu bằng %2$s kèm ngày giờ.
 Videos go to %1$s and photos to %2$s.	Video lưu vào %1$s và ảnh lưu vào %2$s.
 Version code raised	Đã nâng mã phiên bản
-The version number is set as high as Android allows, so Google Play won't offer Meta's updates over this build. Threads still sees its real version. To go back to stock Threads, uninstall this one first, which deletes Threads' data on this phone. Later HushThreads builds need Change version code too, or they won't install over this one.	Mã phiên bản được nâng tối đa để Google Play không ghi đè bản cập nhật của Meta. Threads vẫn thấy số phiên bản thật. Muốn quay về bản gốc cần gỡ cài đặt trước.
+The version number is set as high as Android allows, so Google Play won't offer Meta's updates over this build. Threads still sees its real version. To go back to stock Threads, uninstall this one first, which deletes Threads' data on this phone. Later Threads+ builds need Change version code too, or they won't install over this one.	Mã phiên bản được nâng tối đa để Google Play không ghi đè bản cập nhật của Meta. Threads vẫn thấy số phiên bản thật. Muốn quay về bản gốc cần gỡ cài đặt trước.
 the raised version code	mã phiên bản đã nâng
 Share sheet entry removed	Đã ẩn khỏi bảng chia sẻ
 Threads doesn't show up when you share from other apps. Sharing from Threads to other apps still works.	Threads sẽ không xuất hiện khi bạn chia sẻ từ ứng dụng khác. Chia sẻ từ Threads sang ứng dụng khác vẫn bình thường.
@@ -480,12 +480,12 @@ the new package name	tên gói ứng dụng mới
 Own app name	Tên ứng dụng riêng
 The name under the app's icon.	Tên hiển thị bên dưới biểu tượng ứng dụng.
 the new app name	tên ứng dụng mới
-Support HushThreads	Hỗ trợ Threads X0R
+Support Threads+	Hỗ trợ Threads X0R
 Copy a quick report or save the full one in Threads' own Downloads folder. Links, IDs, cookies and sign-in tokens are left out. Check it for other private text before you share it.	Sao chép báo cáo nhanh hoặc lưu báo cáo đầy đủ vào thư mục Tải xuống của Threads. Liên kết, ID, cookie và token đăng nhập đã được loại bỏ.
 Save the full report in Threads' own Downloads folder.	Lưu báo cáo đầy đủ vào thư mục Tải xuống của Threads.
 Restore diagnostic data	Khôi phục dữ liệu chẩn đoán
 %1$s. This action will be available when it finishes.	%1$s. Thao tác này sẽ khả dụng sau khi hoàn tất.
-Open HushThreads settings	Mở cài đặt Threads X0R
+Open Threads+ Menu	Mở cài đặt Threads X0R
 Restart Threads to apply this change	Khởi động lại Threads để áp dụng thay đổi này
 Restart Threads to apply %1$d changes	Khởi động lại Threads để áp dụng %1$d thay đổi
 Copy text when you hold a post	Sao chép văn bản khi nhấn giữ bài viết
@@ -493,16 +493,16 @@ Copy text and exact post times	Sao chép văn bản, mở spoiler và thời gia
 Report a problem	Báo cáo sự cố
 Opens a GitHub report with your versions and settings filled in. Add what happened.	Mở trang báo lỗi GitHub với thông tin phiên bản và cài đặt điền sẵn.
 Instagram won't open posts here	Instagram không mở bài viết tại đây
-Your Instagram is signed by Meta, and it only opens Threads posts and profiles in a Threads signed by Meta. Tapping one in Instagram shows an error saying it couldn't load the website. Posts you open in Threads itself work as usual. Patch Instagram with HushGram, signed with the same key as HushThreads, and it opens them here.	Instagram gốc do Meta ký nên chỉ mở bài viết Threads trên bản Threads ký bởi Meta. Các bài viết mở trực tiếp trong Threads vẫn bình thường. Hãy vá Instagram bằng cùng khóa ký nếu muốn mở liền mạch.
+Your Instagram is signed by Meta, and it only opens Threads posts and profiles in a Threads signed by Meta. Tapping one in Instagram shows an error saying it couldn't load the website. Posts you open in Threads itself work as usual. Patch Instagram with HushGram, signed with the same key as Threads+, and it opens them here.	Instagram gốc do Meta ký nên chỉ mở bài viết Threads trên bản Threads ký bởi Meta. Các bài viết mở trực tiếp trong Threads vẫn bình thường. Hãy vá Instagram bằng cùng khóa ký nếu muốn mở liền mạch.
 Not saved: Threads needs the Storage permission to save on Android 9. Turn it on in Threads' app info under Permissions, then save again.	Chưa lưu được: Threads cần quyền Bộ nhớ trên Android 9. Bật trong Thông tin ứng dụng > Quyền rồi thử lại.
 Threads needs the Storage permission to save on Android 9. Turn it on in Threads' app info under Permissions, then save again.	Threads cần quyền Bộ nhớ để lưu tệp trên Android 9. Hãy bật trong Thông tin ứng dụng > Quyền.
 Not saved: the download was too slow. Try a faster connection.	Không lưu được: tải quá chậm. Hãy thử mạng nhanh hơn.
 Not saved: the proxy wants a password. Try another network.	Không lưu được: proxy yêu cầu mật khẩu. Hãy thử mạng khác.
 The proxy wants a password. Try another network.	Proxy yêu cầu mật khẩu. Hãy thử mạng khác.
 Settings shortcut on the app icon	Lối tắt cài đặt trên biểu tượng ứng dụng
-Puts HushThreads settings in the menu you get by holding Threads' icon. Off, it leaves that menu.	Thêm lối tắt Threads X0R vào menu khi nhấn giữ biểu tượng ứng dụng.
+Puts Threads+ Menu in the menu you get by holding Threads' icon. Off, it leaves that menu.	Thêm lối tắt Threads X0R vào menu khi nhấn giữ biểu tượng ứng dụng.
 Settings row in Threads' settings	Dòng cài đặt trong Cài đặt Threads
-Adds a HushThreads row just above More settings in Threads' settings. Off, the row is gone the next time you open Threads' settings.	Thêm mục Threads X0R ngay trên phần Cài đặt khác trong Cài đặt Threads.
+Adds a Threads+ row just above More settings in Threads' settings. Off, the row is gone the next time you open Threads' settings.	Thêm mục Threads X0R ngay trên phần Cài đặt khác trong Cài đặt Threads.
 Open settings from the logo	Mở cài đặt từ logo
 A long press on the Threads logo at the top of the feed opens these settings. Off, the long press does nothing.	Nhấn giữ logo Threads trên đầu bảng tin để mở cài đặt này.
 Stays on, since it's the only way left into these settings.	Luôn bật vì đây là lối vào duy nhất còn lại để mở cài đặt.
@@ -523,11 +523,11 @@ Takes the reply button off posts and replies, with its count. Restart Threads to
 Takes the repost button off posts and replies, with its count. Restart Threads to see the change.	Ẩn nút đăng lại và bộ đếm. Khởi động lại Threads để áp dụng.
 Takes the share button off posts and replies. Restart Threads to see the change.	Ẩn nút chia sẻ trên bài viết và bình luận. Khởi động lại Threads để áp dụng.
 Takes the save button off posts and replies, so you can't tap it by mistake. Restart Threads to see the change.	Ẩn nút lưu để tránh bấm nhầm. Khởi động lại Threads để áp dụng.
-Use the HushThreads logo	Dùng logo Threads X0R
-Shows the HushThreads logo at the top of your feed in place of the Threads logo. It doesn't spin while the feed refreshes. Restart Threads to see the change.	Hiển thị logo Threads X0R ở đầu bảng tin thay cho logo Threads gốc. Khởi động lại để áp dụng.
-HushThreads icon	Biểu tượng Threads X0R
-The app's icon on your home screen is the HushThreads logo.	Biểu tượng ứng dụng trên màn hình chính sử dụng logo Threads X0R.
-the HushThreads icon	biểu tượng Threads X0R
+Use the Threads+ logo	Dùng logo Threads X0R
+Shows the Threads+ logo at the top of your feed in place of the Threads logo. It doesn't spin while the feed refreshes. Restart Threads to see the change.	Hiển thị logo Threads X0R ở đầu bảng tin thay cho logo Threads gốc. Khởi động lại để áp dụng.
+Threads+ icon	Biểu tượng Threads X0R
+The app's icon on your home screen is the Threads+ logo.	Biểu tượng ứng dụng trên màn hình chính sử dụng logo Threads X0R.
+the Threads+ icon	biểu tượng Threads X0R
 No font picked yet. Pick a .ttf or .otf file.	Chưa chọn phông chữ. Hãy chọn tệp .ttf hoặc .otf.
 A font file is picked. Tap to pick another.	Đã chọn một tệp phông chữ. Nhấn để đổi tệp khác.
 %1$s is picked. Tap to pick another.	Đã chọn %1$s. Nhấn để đổi tệp khác.

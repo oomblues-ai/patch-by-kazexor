@@ -442,7 +442,7 @@ public final class ThreadsAppLock {
             root.setPadding(pad, pad, pad, pad);
 
             TextView title = new TextView(activity);
-            title.setText(L10n.t(activity, "Threads X0R Locked"));
+            title.setText(L10n.t(activity, "Threads+ Locked"));
             title.setTextColor(Color.WHITE);
             title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
             title.setGravity(Gravity.CENTER);
@@ -619,7 +619,7 @@ public final class ThreadsAppLock {
             CancellationSignal signal = new CancellationSignal();
             biometricCancel = signal;
             BiometricPrompt.Builder builder = new BiometricPrompt.Builder(activity)
-                    .setTitle(L10n.t(activity, "Unlock Threads X0R"))
+                    .setTitle(L10n.t(activity, "Unlock Threads+"))
                     .setNegativeButton(L10n.t(activity, "Use PIN"), activity.getMainExecutor(),
                             (DialogInterface d, int w) -> { });
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
